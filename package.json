@@ -6,14 +6,14 @@
   "private": true,
   "packageManager": "pnpm@12.25.1",
   "scripts": {
+    "prepare": "git config core.hooksPath .githooks",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "biome lint .",
     "format": "biome format --write .",
-    "check": "biome check .",
+    "check": "biome check . && tsc --noEmit",
     "check:fix": "biome check --write .",
-    "typecheck": "tsc --noEmit",
     "ci": "biome ci . && tsc --noEmit"
   },
   "dependencies": {
