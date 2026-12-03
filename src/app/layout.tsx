@@ -1,6 +1,6 @@
-import { TooltipProvider } from "@/shared/components/ui/tooltip";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { TooltipProvider } from "@/shared/components/ui/tooltip";
 import "./globals.css";
 
 const inter = Inter({

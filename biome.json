@@ -7,14 +7,7 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": [
-      "**",
-      "!!.next",
-      "!!dist",
-      "!!coverage",
-      "!next-env.d.ts",
-      "!public/**/*.svg"
-    ]
+    "includes": ["**", "!!.next", "!!dist", "!!coverage", "!next-env.d.ts", "!public/**/*.svg"]
   },
   "formatter": {
     "enabled": true,
